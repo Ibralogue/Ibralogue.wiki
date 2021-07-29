@@ -7,7 +7,8 @@ For the `Interaction Dialogue` reference, create a new Ibralogue file from the c
 
 and then assign it to the `Interaction Dialogue` reference.
 
-Open the Ibralogue file you create and it should look something like this:
+
+Open the Ibralogue file you have created and it should look something like this:
 ```
 ~NPC
 -Hello World!
