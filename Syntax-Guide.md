@@ -15,7 +15,7 @@ Ibralogue's syntax is extremely simple as it is built for readability and ease o
 ~NPC
 !"Images/CharacterPortraits/NPC/Smiling.png"
 ```
-## Styling Guidelines
+## Styling Guideline
 Characters should not have spaces between them and the information they represent: 
 
 ❌ `~ NPC`  
