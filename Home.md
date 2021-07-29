@@ -11,4 +11,4 @@ Open the Ibralogue file you create and it should look something like this:
 ~NPC
 -Hello World!
 ```
-This is basically the `Hello World!` equivalent of Ibralogue. For more information on the syntax of how the dialogue files work, see the [syntax guide](https://github.com/ibra/Ibralogue/wiki/syntax_guide).
+This is basically the `Hello World!` equivalent of Ibralogue. For more information on the syntax of how the dialogue files work, see the [syntax guide](https://github.com/ibra/Ibralogue/wiki/Syntax-Guide).
