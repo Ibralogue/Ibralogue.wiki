@@ -16,10 +16,20 @@ Ibralogue's syntax is extremely simple as it is built for readability and ease o
 !"Images/CharacterPortraits/NPC/Smiling.png"
 ```
 ## Styling Guideline
-Characters should not have spaces between them and the information they represent: 
+Characters are allowed to have or not to have spaces between them and the information they represent, however whichever style is chosen must stay consistent throughout all dialogue files: 
 
-❌ `~ NPC`  
-✔️ `~NPC`  
+✔️  
+`~ NPC`  
+`- Hello`  
 
-❌ `- This is a sentence`    
-✔️ `-This is a sentence`
+❌  
+`~NPC`  
+`- Hello`
+
+Global Variables must be in UPPERCASE.  
+✔️  
+`~NPC`  
+ `-Hello, %PLAYERNAME%`  
+❌  
+`~NPC`  
+  `-Hello, %playername%` 
