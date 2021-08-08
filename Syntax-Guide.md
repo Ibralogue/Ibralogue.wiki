@@ -18,7 +18,12 @@ Ibralogue's syntax is extremely simple as it is built for readability and ease o
 !"Images/CharacterPortraits/NPC/Smiling.png"
 ```
 
-`#` is used to denote comments. 
+`#` is used to denote comments. There are no multi-line comments.
+```
+#This is the moment where the fight gets heated up
+~NPC
+-Time to die.
+```
 
 ### Global Variables
 Global variables allow for predefined variables that can be used in dialogues for things like player names and other options that can be chosen or changed at runtime. They would be defined in the code like so:
