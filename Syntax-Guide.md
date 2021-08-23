@@ -36,6 +36,21 @@ and would be used in `.ibra` files like so:
 ~NPC
 -Hi, %PLAYERNAME%.
 ```
+### Function Invocation
+Static functions can now be invoked directly from Ibralogue! To set up a static function to be recognized by Ibralogue, add the `DialogueFunction` attribute like so:
+```cs
+[DialogueFunction]
+public static void Die() 
+{
+    Debug.Log("Dead.");
+}
+```
+...and invoking the function is extremely simple! It would look something like this
+```
+~NPC
+-Time To Die.
+Die()
+```
 
 ## Styling Guideline
 Characters are allowed to have or not to have spaces between them and the information they represent, however whichever style is chosen must stay consistent throughout all dialogue files: 
