@@ -10,7 +10,7 @@ and then assign it to the `Interaction Dialogue` reference.
 
 Open the Ibralogue file you have created and it should look something like this:
 ```
-~NPC
--Hello World!
+[NPC]
+Hello World!
 ```
 This is basically the `Hello World!` equivalent of Ibralogue. For more information on the syntax of how the dialogue files work, see the [syntax guide](https://github.com/ibra/Ibralogue/wiki/Syntax-Guide).
