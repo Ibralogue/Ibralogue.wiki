@@ -1,4 +1,3 @@
-## Syntax Overview
 Ibralogue's syntax is extremely simple as it is built for readability and ease of use.
 
 ### Basic Dialogue
